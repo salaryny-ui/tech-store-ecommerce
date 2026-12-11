@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تواصل معنا | تك ستور</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">تك ستور</a>
+    <button id="menu-btn" aria-label="القائمة">☰</button>
+    <nav id="nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="index.html#products">المنتجات</a>
+      <a href="contact.html">تواصل معنا</a>
+      <a href="cart.html">السلة (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+  <main>
+    <h1>تواصل معنا</h1>
+    <p>عندك سؤال أو استفسار؟ اكتب لنا وسنرد عليك.</p>
+    <form id="contact-form" novalidate>
+      <div class="field">
+        <label for="name">الاسم</label>
+        <input id="name">
+        <small class="error" id="name-error"></small>
+      </div>
+      <div class="field">
+        <label for="email">البريد الإلكتروني</label>
+        <input id="email" type="email">
+        <small class="error" id="email-error"></small>
+      </div>
+      <div class="field">
+        <label for="msg">الرسالة</label>
+        <textarea id="msg" rows="5"></textarea>
+        <small class="error" id="msg-error"></small>
+      </div>
+      <button class="btn">إرسال</button>
+    </form>
+  </main>
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h3>تك ستور</h3>
+        <p>متجر إلكترونيات: موبايلات ولابتوبات وإكسسوارات.</p>
+      </div>
+      <div>
+        <h3>روابط</h3>
+        <a href="index.html">الرئيسية</a>
+        <a href="index.html#products">المنتجات</a>
+        <a href="cart.html">السلة</a>
+        <a href="contact.html">تواصل معنا</a>
+      </div>
+      <div>
+        <h3>تواصل معنا</h3>
+        <p>store@example.com</p>
+        <p>غزة، فلسطين</p>
+        <p>من السبت إلى الخميس</p>
+      </div>
+    </div>
+    <p class="copy">جميع الحقوق محفوظة &copy; 2026 تك ستور</p>
+  </footer>
+  <div id="toast" role="status"></div>
+  <script src="js/common.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
